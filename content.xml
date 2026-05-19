@@ -1,0 +1,1161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260517201155VNOPQZ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260517201155ILBFSK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>DALE VOZ A TU PERSONAJE Y CREA UNA AVENTURA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Rosalía López Manzano</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta Situación de Aprendizaje propone al alumnado de 6º de Primaria actuar como periodistas de investigación para dar voz al personal que hace posible el funcionamiento diario del centro (conserjería, equipo directivo, personal de cocina, profesorado, etc.).El alumnado trabajará de forma cooperativa para cubrir todas las fases de una producción periodística real: desde el diseño de un guion de entrevista hasta la síntesis de información en soportes digitales modernos. El producto final será una infografía digital que se expondrá al resto de la comunidad educativa, fomentando el desarrollo de la expresión oral y la alfabetización mediática.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779041449451</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpa3cfhv-iat7touns</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfhv-iat7touns</odePageId>
+      <odeBlockId>block-1778694481923-wrp8eot0v</odeBlockId>
+      <blockName>DALE VOZ A TU PERSONAJE Y CREA UNA AVENTURA</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfhv-iat7touns</odePageId>
+          <odeBlockId>block-1778694481923-wrp8eot0v</odeBlockId>
+          <odeIdeviceId>idevice-1778694481921-q56s4pb92</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778694481921-q56s4pb92" title="" href="{{context_path}}/content/resources/roszie-read-out-7371168_1920.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/roszie-read-out-7371168_1920.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778694481921-q56s4pb92","img_0":{"img":"{{context_path}}/content/resources/roszie-read-out-7371168_1920.jpg","thumbnail":"{{context_path}}/content/resources/roszie-read-out-7371168_1920.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfhy-xj4pu4xly</odePageId>
+  <odeParentPageId>page-mpa3cfhv-iat7touns</odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfhy-xj4pu4xly</odePageId>
+      <odeBlockId>block-1778694067835-j0gk2zq9q</odeBlockId>
+      <blockName>TAREAS DEL PROYECTO CON SUS CRITERIOS DE EVALUACIÓN</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfhy-xj4pu4xly</odePageId>
+          <odeBlockId>block-1778694067835-j0gk2zq9q</odeBlockId>
+          <odeIdeviceId>idevice-1778694067834-c38i7j4gj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Criterios de evaluación de los contenidos de la SDA_page-0001.jpg" width="1280" height="905" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Criterios de evaluación de los contenidos de la SDA_page-0002.jpg" width="1280" height="905" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778694067834-c38i7j4gj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Criterios de evaluación de los contenidos de la SDA_page-0001.jpg\" width=\"1280\" height=\"905\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Criterios de evaluación de los contenidos de la SDA_page-0002.jpg\" width=\"1280\" height=\"905\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi0-k65oo3x02</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN Y DESCRIPCIÓN</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi0-k65oo3x02</odePageId>
+      <odeBlockId>block-1778524641287-i8qkpx00k</odeBlockId>
+      <blockName>Presentamos el trabajo</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi0-k65oo3x02</odePageId>
+          <odeBlockId>block-1778524641287-i8qkpx00k</odeBlockId>
+          <odeIdeviceId>idevice-1778524641285-x0h5b58oi</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">DALE VOZ A TU PERSONAJE</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Esta Situación de Aprendizaje propone al alumnado de 6º de Primaria actuar como periodistas de investigación para dar voz al personal que hace posible el funcionamiento diario del centro (conserjería, equipo directivo, personal de cocina, profesorado, etc.).El alumnado trabajará de forma cooperativa para cubrir todas las fases de una producción periodística real: desde el diseño de un guion de entrevista hasta la síntesis de información en soportes digitales modernos. El producto final será una infografía digital que se expondrá al resto de la comunidad educativa, fomentando el desarrollo de la expresión oral y la alfabetización mediática.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Rosalía López Manzano</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi2-sda6lsso7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN TAREA</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN TAREA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN TAREA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi2-sda6lsso7</odePageId>
+      <odeBlockId>block-1778525124571-nao4f9qjm</odeBlockId>
+      <blockName>DESCRIPCIÓN DE LA TAREA</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi2-sda6lsso7</odePageId>
+          <odeBlockId>block-1778525124571-nao4f9qjm</odeBlockId>
+          <odeIdeviceId>idevice-1778525124569-9hchvxtps</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/vmj3hnosz3ve893" title="">https://canva.link/vmj3hnosz3ve893</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778525124569-9hchvxtps","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/vmj3hnosz3ve893\" title=\"\">https://canva.link/vmj3hnosz3ve893</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi2-sda6lsso7</odePageId>
+      <odeBlockId>block-1778525776623-3q9kxoirm</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi2-sda6lsso7</odePageId>
+          <odeBlockId>block-1778525776623-3q9kxoirm</odeBlockId>
+          <odeIdeviceId>idevice-1778525776621-0dv8kuhup</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778525776621-0dv8kuhup" title="" href="{{context_path}}/content/resources/DESCRIPCIÓN DE LA TAREAjpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/DESCRIPCIÓN DE LA TAREAjpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778525776621-0dv8kuhup","img_0":{"img":"{{context_path}}/content/resources/DESCRIPCIÓN DE LA TAREAjpg","thumbnail":"{{context_path}}/content/resources/DESCRIPCIÓN DE LA TAREAjpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi4-y27oc1h45</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi4-y27oc1h45</odePageId>
+      <odeBlockId>block-1778525646332-veda6qzoe</odeBlockId>
+      <blockName>PROTECCIÓN DE DATOS</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi4-y27oc1h45</odePageId>
+          <odeBlockId>block-1778525646332-veda6qzoe</odeBlockId>
+          <odeIdeviceId>idevice-1778525646330-peqdn2sic</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778525646330-peqdn2sic" title="" href="{{context_path}}/content/resources/PROTECCIÓN DE DATOSjpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/PROTECCIÓN DE DATOSjpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778525646330-peqdn2sic","img_0":{"img":"{{context_path}}/content/resources/PROTECCIÓN DE DATOSjpg","thumbnail":"{{context_path}}/content/resources/PROTECCIÓN DE DATOSjpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi4-7szm59u3n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi4-7szm59u3n</odePageId>
+      <odeBlockId>block-1778525946639-om0ovuygn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi4-7szm59u3n</odePageId>
+          <odeBlockId>block-1778525946639-om0ovuygn</odeBlockId>
+          <odeIdeviceId>idevice-1778525946638-3sl8n702y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mi actividad va dirigida al alumnado de 6.º de Primaria que elaborará un cuento digital ilustrado utilizando Canva, en el que combinará texto narrativo e imágenes creadas o seleccionadas por ellos mismos.</p>
+<p>Esta actividad permite desarrollar varias áreas a la vez: Competencia en comunicación lingüística: donde el alumnado creará textos narrativos usando un vocabulario adecuado con coherencia y cohesión. <br />Competencia digital: usando el ordenador para diseñar y seleccionar imágenes. La Creatividad y expresión artística: cuando busquen el diseño del cuento, seleccionen las imágenes, colores, tipo de letra...  y  trabajo cooperativo: porque tienen que planificar, repartirse tareas y revisar el trabajo realizado.</p>
+<p>El alumnado va a aprender a realizar diferentes tareas como: planificar un cuento y escribirlo, organizar la información para el formato visual, combinar texto e imagen con sentido para el cuento, usar Canva de forma básica (insertar imágenes, aumentar tamaños, textos, fondos...), revisar y mejorar la producción para su entrega. Respetar el uso de imágenes y crear su Creative Commons.<br /> <br />El uso de Canva tiene como objetivo facilitar la creación de un producto final digital en el que el alumnado integre texto e imagen de manera coherente, desarrollando simultáneamente la competencia en comunicación lingüística y la competencia digital.</p>
+<p>A través de esta herramienta, se pretende que el alumnado sea capaz de diseñar, organizar y presentar información de forma visual, utilizando recursos digitales de manera autónoma, creativa y responsable.</p>
+<p>La elección de Canva como herramienta se fundamenta en varios aspectos clave: Canva permite combinar de forma sencilla distintos elementos (texto, imágenes, iconos, fondos), lo que la convierte en una herramienta idónea para la creación de cuentos digitales. Su interfaz intuitiva facilita que el alumnado pueda centrarse en el contenido (la narración) sin que el manejo técnico suponga una dificultad excesiva. Se trata de una herramienta accesible desde cualquier dispositivo con conexión a internet, lo que favorece su uso tanto en el aula como en casa. Además, su popularidad y uso extendido la convierten en un recurso cercano al entorno digital del alumnado. Creo que es una herramienta adecuada al alumnado de sexto nivel y que tiene capacidad de trabajar con él de forma autónoma y cooperativa. El uso de Canva contribuye al desarrollo de la competencia digital, ya que el alumnado: Aprende a crear contenidos digitales, selecciona y organiza información, utiliza recursos visuales de forma intencionada y se inicia en el uso responsable de imágenes (autoría, licencias).</p>
+<p>Todo ello en línea con un enfoque educativo que promueve un uso crítico, seguro y creativo de la tecnología.</p>
+<p>En conjunto, Canva se presenta como una herramienta adecuada para esta situación de aprendizaje, ya que permite integrar contenidos lingüísticos y digitales en una tarea significativa, motivadora y ajustada al nivel de desarrollo del alumnado al cual se la presento.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778525946638-3sl8n702y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mi actividad va dirigida al alumnado de 6.º de Primaria que elaborará un cuento digital ilustrado utilizando Canva, en el que combinará texto narrativo e imágenes creadas o seleccionadas por ellos mismos.</p>\n<p>Esta actividad permite desarrollar varias áreas a la vez: Competencia en comunicación lingüística: donde el alumnado creará textos narrativos usando un vocabulario adecuado con coherencia y cohesión. <br />Competencia digital: usando el ordenador para diseñar y seleccionar imágenes. La Creatividad y expresión artística: cuando busquen el diseño del cuento, seleccionen las imágenes, colores, tipo de letra...  y  trabajo cooperativo: porque tienen que planificar, repartirse tareas y revisar el trabajo realizado.</p>\n<p>El alumnado va a aprender a realizar diferentes tareas como: planificar un cuento y escribirlo, organizar la información para el formato visual, combinar texto e imagen con sentido para el cuento, usar Canva de forma básica (insertar imágenes, aumentar tamaños, textos, fondos...), revisar y mejorar la producción para su entrega. Respetar el uso de imágenes y crear su Creative Commons.<br /> <br />El uso de Canva tiene como objetivo facilitar la creación de un producto final digital en el que el alumnado integre texto e imagen de manera coherente, desarrollando simultáneamente la competencia en comunicación lingüística y la competencia digital.</p>\n<p>A través de esta herramienta, se pretende que el alumnado sea capaz de diseñar, organizar y presentar información de forma visual, utilizando recursos digitales de manera autónoma, creativa y responsable.</p>\n<p>La elección de Canva como herramienta se fundamenta en varios aspectos clave: Canva permite combinar de forma sencilla distintos elementos (texto, imágenes, iconos, fondos), lo que la convierte en una herramienta idónea para la creación de cuentos digitales. Su interfaz intuitiva facilita que el alumnado pueda centrarse en el contenido (la narración) sin que el manejo técnico suponga una dificultad excesiva. Se trata de una herramienta accesible desde cualquier dispositivo con conexión a internet, lo que favorece su uso tanto en el aula como en casa. Además, su popularidad y uso extendido la convierten en un recurso cercano al entorno digital del alumnado. Creo que es una herramienta adecuada al alumnado de sexto nivel y que tiene capacidad de trabajar con él de forma autónoma y cooperativa. El uso de Canva contribuye al desarrollo de la competencia digital, ya que el alumnado: Aprende a crear contenidos digitales, selecciona y organiza información, utiliza recursos visuales de forma intencionada y se inicia en el uso responsable de imágenes (autoría, licencias).</p>\n<p>Todo ello en línea con un enfoque educativo que promueve un uso crítico, seguro y creativo de la tecnología.</p>\n<p>En conjunto, Canva se presenta como una herramienta adecuada para esta situación de aprendizaje, ya que permite integrar contenidos lingüísticos y digitales en una tarea significativa, motivadora y ajustada al nivel de desarrollo del alumnado al cual se la presento.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi5-3g2flc9ip</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi5-3g2flc9ip</odePageId>
+      <odeBlockId>block-1778526300630-jtm2nz639</odeBlockId>
+      <blockName>Herramientas de Curación de Contenido</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi5-3g2flc9ip</odePageId>
+          <odeBlockId>block-1778526300630-jtm2nz639</odeBlockId>
+          <odeIdeviceId>idevice-1778526300627-yxov38a1e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se presentan los enlaces de las Herramientas de Curación de Contenidos sobre el trabajo.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAwFsVvIAA41_W3RrrQ==">https://www.symbaloo.com/shared/AAAAAwFsVvIAA41_W3RrrQ==</a></p>
+<p><a href="https://padlet.com/rlopman067/cuentos-y-mas-i8zckil032mk24d9">https://padlet.com/rlopman067/cuentos-y-mas-i8zckil032mk24d9</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778526300627-yxov38a1e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se presentan los enlaces de las Herramientas de Curación de Contenidos sobre el trabajo.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAwFsVvIAA41_W3RrrQ==\">https://www.symbaloo.com/shared/AAAAAwFsVvIAA41_W3RrrQ==</a></p>\n<p><a href=\"https://padlet.com/rlopman067/cuentos-y-mas-i8zckil032mk24d9\">https://padlet.com/rlopman067/cuentos-y-mas-i8zckil032mk24d9</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi6-fdxl1gj94</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA DE TRABAJO</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA DE TRABAJO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA DE TRABAJO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi6-fdxl1gj94</odePageId>
+      <odeBlockId>block-1778526508022-ou61pae8r</odeBlockId>
+      <blockName>Línea de trabajo</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi6-fdxl1gj94</odePageId>
+          <odeBlockId>block-1778526508022-ou61pae8r</odeBlockId>
+          <odeIdeviceId>idevice-1778526508020-sujna81nd</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778526508020-sujna81nd" title="" href="{{context_path}}/content/resources/English Family Interview Digital Worksheet Bright Illustrative (3).jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/English Family Interview Digital Worksheet Bright Illustrative (3).jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778526508020-sujna81nd","img_0":{"img":"{{context_path}}/content/resources/English Family Interview Digital Worksheet Bright Illustrative (3).jpg","thumbnail":"{{context_path}}/content/resources/English Family Interview Digital Worksheet Bright Illustrative (3).jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi7-nzeremy44</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRITERIOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi7-nzeremy44</odePageId>
+      <odeBlockId>block-1778526706137-114j30x2z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi7-nzeremy44</odePageId>
+          <odeBlockId>block-1778526706137-114j30x2z</odeBlockId>
+          <odeIdeviceId>idevice-1778526706136-pv5vpb11j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0001.jpg" width="1280" height="906" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0002.jpg" width="1280" height="906" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0003.jpg" width="1280" height="906" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0004.jpg" width="1280" height="906" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0005.jpg" width="1280" height="906" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0006.jpg" width="1280" height="906" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778526706136-pv5vpb11j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0001.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0002.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0003.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0004.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0005.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_ (1)_page-0006.jpg\" width=\"1280\" height=\"906\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpa3cfi8-vsau77siy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ELEGIMOS Y CREAMOS INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ELEGIMOS Y CREAMOS INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ELEGIMOS Y CREAMOS INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpa3cfi8-vsau77siy</odePageId>
+      <odeBlockId>block-1778527746625-5ctlqxuxw</odeBlockId>
+      <blockName>ELEGIMOS Y CREAMOS INSTRUMENTOS DE EVALUACIÓN</blockName>
+      <iconName>objetives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpa3cfi8-vsau77siy</odePageId>
+          <odeBlockId>block-1778527746625-5ctlqxuxw</odeBlockId>
+          <odeIdeviceId>idevice-1778527746619-mdw2nrl9n</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778527746619-mdw2nrl9n" title="" href="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0001.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0001.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1778527746619-mdw2nrl9n" title="" href="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0002.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0002.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1778527746619-mdw2nrl9n" title="" href="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0003.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0003.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778527746619-mdw2nrl9n","img_0":{"img":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0001.jpg","thumbnail":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0001.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0002.jpg","thumbnail":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0002.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0003.jpg","thumbnail":"{{context_path}}/content/resources/Tarea elegimos y creamos instrumentos de evaluación_page-0003.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
